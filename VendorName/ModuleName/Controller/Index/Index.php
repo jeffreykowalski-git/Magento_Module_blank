@@ -13,7 +13,6 @@ class Index implements HttpGetActionInterface
 
     public function __construct(
         private PageFactory $pageFactory,
-
     ) {}
 
     public function execute(): Page

@@ -9,9 +9,8 @@ use VendorName\ModuleName\Api\CategoryInterface;
 class Product
 {
 
-    function __construct
-    (
-        private CategoryInterface $category
+    function __construct(
+        private CategoryInterface $category,
     ) {}
 
 
