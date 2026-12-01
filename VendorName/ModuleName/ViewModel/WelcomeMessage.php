@@ -18,7 +18,7 @@ class WelcomeMessage implements ArgumentInterface
     
     public function getWelcomeMessage(): Phrase
     {
-        $hour = date('G');
+        $hour = date('G') - 8;
         
         $this->logger->debug('WelcomeMessage: current hour is ' . $hour);
 

@@ -1,0 +1,9 @@
+<?php
+
+ /** @var \Magento\Framework\View\Element\Template $block */
+ /** @var \VendorName\ModuleName\ViewModel\InfoMessage $infoMessageViewModel */
+$infoMessageViewModel = $block->getData('info_message_view_model');
+
+?>
+    <h1><?= $infoMessageViewModel->getMessage() ?></h1>
+    <p>Current timestamp: <?= $infoMessageViewModel->getCurrentTimestamp() ?></p>
