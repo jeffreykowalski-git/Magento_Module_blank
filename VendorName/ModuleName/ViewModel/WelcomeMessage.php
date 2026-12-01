@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace VendorName\ModuleName\ViewModel;
 
-use Jose\Component\Core\Util\Ecc\Math;
 use Magento\Framework\Phrase;
 use Magento\Framework\View\Element\Block\ArgumentInterface;
 use Psr\Log\LoggerInterface;
