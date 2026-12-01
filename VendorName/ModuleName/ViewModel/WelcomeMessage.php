@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace VendorName\ModuleName\ViewModel;
 
+use Jose\Component\Core\Util\Ecc\Math;
 use Magento\Framework\Phrase;
 use Magento\Framework\View\Element\Block\ArgumentInterface;
 use Psr\Log\LoggerInterface;
@@ -18,7 +19,7 @@ class WelcomeMessage implements ArgumentInterface
     
     public function getWelcomeMessage(): Phrase
     {
-        $hour = date('G');
+        $hour = date('G') - 8;
         
         $this->logger->debug('WelcomeMessage: current hour is ' . $hour);
 
