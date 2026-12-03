@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="catalog_product_save_after"><!-- Note event defined here not in observer class -->
+        <observer name="vendorname_product_save_observer"
+            instance="VendorName\ModuleName\Observer\ProductSaveObserver" />
+    </event>
+</config>
