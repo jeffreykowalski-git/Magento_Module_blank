@@ -13,8 +13,7 @@ class WelcomeMessage implements ArgumentInterface
 
     public function __construct(
         private readonly LoggerInterface $logger
-    ) {
-    }
+    ){}
     
     public function getWelcomeMessage(): Phrase
     {
