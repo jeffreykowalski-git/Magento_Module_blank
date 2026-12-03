@@ -1,4 +1,13 @@
 <?xml version="1.0"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
     <preference for="VendorName\ModuleName\Api\CategoryInterface" type="VendorName\ModuleName\Model\Category"/>
+
+    <type name="VendorName\ModuleName\Logger\CustomLogger">
+        <arguments>
+            <argument name="name" xsi:type="string">custom</argument>
+            <argument name="handlers" xsi:type="array">
+                <item name="custom" xsi:type="object">VendorName\ModuleName\Logger\Handler</item>
+            </argument>
+        </arguments>
+    </type>
 </config>
