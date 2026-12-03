@@ -5,8 +5,7 @@ declare(strict_types=1);
 namespace VendorName\ModuleName\Controller\Index;
 
 use Magento\Framework\App\Action\HttpGetActionInterface;
-use Magento\Framework\View\Result\Page;
-use Magento\Framework\View\Result\PageFactory;
+use Magento\Framework\View\Result\{Page,PageFactory};
 
 class Index implements HttpGetActionInterface
 {

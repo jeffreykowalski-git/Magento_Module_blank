@@ -6,24 +6,20 @@ namespace VendorName\ModuleName\Block;
 
 use Magento\Catalog\Helper\Data as CatalogHelper;
 use Magento\Catalog\Model\Product;
-use Magento\InventorySalesApi\Api\StockResolverInterface;
+use Magento\InventorySalesApi\Api\{StockResolverInterface,GetProductSalableQtyInterface};
 use Magento\InventorySalesApi\Api\Data\SalesChannelInterface;
-use Magento\InventorySalesApi\Api\GetProductSalableQtyInterface;
 use Magento\Store\Model\StoreManagerInterface;
 use Magento\Framework\View\Element\Template;
 
 class StockLeft extends Template 
 {
-    /**
-     * @var Product
-     */
-    private Product $product;
 
     public function __construct(
         Template\Context $context,
         private CatalogHelper $catalogHelper,
         private StockResolverInterface $stockResolver,
         private StoreManagerInterface $storeManager,
+        private Product $product,
         private GetProductSalableQtyInterface $salableQty,
         array $data = []
     ) {

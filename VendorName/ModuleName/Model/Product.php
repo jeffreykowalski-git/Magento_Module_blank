@@ -4,13 +4,13 @@ declare(strict_types=1);
 
 namespace VendorName\ModuleName\Model;
 
-use VendorName\ModuleName\Api\CategoryInterface;
+use VendorName\ModuleName\Api\CategoryInterface as Category;
 
 class Product
 {
 
     function __construct(
-        private CategoryInterface $category,
+        private Category $category,
     ) {}
 
 
